@@ -1,0 +1,4 @@
+slug: fssstack-start
+type: github
+remote: mp-lb/fssstack-start
+setupCommand: zap task worktree-setup
