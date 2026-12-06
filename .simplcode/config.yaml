@@ -1,4 +1,6 @@
 slug: fssstack-start
 type: github
 remote: mp-lb/fssstack-start
+emoji: 🏃‍♂️
+description: Fssstack project configurator.
 setupCommand: zap task worktree-setup
