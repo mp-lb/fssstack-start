@@ -3,4 +3,8 @@ type: github
 remote: mp-lb/fssstack-start
 emoji: 🏃‍♂️
 description: Fssstack project configurator.
+tags:
+- mp-lb
+- fssstack
+- arcnet
 setupCommand: zap task worktree-setup
