@@ -10,5 +10,3 @@ Shared tooling is developed in sibling checkouts under `~/Work`: Zapper (`zapper
 
 Keep only Fssstack Start-specific documents under `docs/`. This project has no dedicated Forum store or sync configuration.
 
-For FSS Stack alignment audits, follow root `audit.md`.
-

@@ -2,7 +2,7 @@ slug: fssstack-start
 type: github
 remote: mp-lb/fssstack-start
 emoji: 🏃‍♂️
-description: Fssstack project configurator.
+description: CLI for creating FSS Stack projects.
 tags:
 - mp-lb
 - fssstack
