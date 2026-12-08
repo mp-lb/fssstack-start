@@ -78,7 +78,7 @@ export const projectPromptSchema = z
       .max(200, "GitHub repository is too long.")
       .regex(
         githubRepositoryPattern,
-        "Use owner/repository, like mp-lb/stackforge.",
+        "Use owner/repository, like mp-lb/helloworld.",
       ),
     packagePrefix: z
       .string()

@@ -60,7 +60,10 @@ describe("fssstack cli", () => {
       '{"description":"My app","githubRepository":"example/my-app"}',
     );
 
-    expect(prompt).toContain("read SETUP_PROCESS.md --store mp-lb/fssstack");
+    expect(prompt).toContain(
+      "skills read fssstack-setup --store mp-lb/stackforge --folder /",
+    );
+
     expect(prompt).not.toContain("mkdir -p .forum");
     expect(prompt).not.toContain("sync.example.yaml");
   });
