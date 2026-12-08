@@ -1,11 +1,9 @@
 name: Fssstack Start
 slug: fssstack-start
 emoji: "🏃‍♂️"
-description: Configurator for Fssstack projects.
+description: CLI for creating FSS Stack projects.
 packagePrefix: "@mp-lb"
 extensions: []
 backendServices: []
-frontendClients:
-  - slug: frontend
-    type: react-vite
+frontendClients: []
 libraryPackages: []

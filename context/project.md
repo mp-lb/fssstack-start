@@ -1,6 +1,6 @@
 # FSS Stack Start
 
-FSS Stack Start provides the configurator and CLI for creating FSS Stack projects. Keep its `fssstack.yaml` input contract aligned with the `fssstack-setup` skill in `mp-lb/stackforge`.
+FSS Stack Start provides the CLI for creating FSS Stack projects. Keep its `fssstack.yaml` input contract aligned with the `fssstack-setup` skill in `mp-lb/stackforge`.
 
 ### Related tooling
 
@@ -12,8 +12,3 @@ Keep only Fssstack Start-specific documents under `docs/`. This project has no d
 
 For FSS Stack alignment audits, follow root `audit.md`.
 
-## Project UI
-
-Frontend packages: `apps/frontend`. Run component installation in the relevant package.
-
-Installed shadcn component locations: `apps/frontend/src/components/ui` (configuration: `apps/frontend/components.json`, theme: `apps/frontend/src/index.css`).

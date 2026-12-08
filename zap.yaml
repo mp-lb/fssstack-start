@@ -2,13 +2,6 @@ project: fssstack-start
 env-files:
   - .env.local
   - .env
-homepage: http://localhost:${FRONTEND_PORT}
-ports:
-  - FRONTEND_PORT
-native:
-  frontend:
-    cmd: pnpm --filter @mp-lb/fssstack-start-frontend dev --host 0.0.0.0 --port ${FRONTEND_PORT}
-    env: "*"
 tasks:
   scripts:
     desc: Introduce this project

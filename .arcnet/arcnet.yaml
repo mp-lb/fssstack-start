@@ -2,22 +2,6 @@ version: 1
 project: fssstack-start
 environment: mp-lb
 repository: mp-lb/fssstack-start
-vercel:
-  dnsZone: mp-lb.dev
-  sites:
-    frontend:
-      domain: fssstack.mp-lb.dev
-      mode: new
-      projectName: arcnet.fssstack-start.frontend
-      root: apps/frontend
-      build: [ pnpm, --filter, "@mp-lb/fssstack-start-frontend", build ]
-      output: apps/frontend/dist
-      outputConfig:
-        version: 3
-        routes:
-          - handle: filesystem
-          - src: "/(.*)"
-            dest: /index.html
 variables:
   store: mp-lb/mp-lb
   paths:
@@ -28,9 +12,6 @@ secrets:
       store: mp-lb/mp-lb
       path: /admin/standard-secrets.json.enc
   consumers:
-    deploy:
-      CLOUDFLARE_API_TOKEN: CLOUDFLARE_API_TOKEN
-      VERCEL_TOKEN: VERCEL_API_TOKEN
     publish:
       NPM_TOKEN: NPM_TOKEN
       NODE_AUTH_TOKEN: NPM_TOKEN

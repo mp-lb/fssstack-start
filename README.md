@@ -1,6 +1,6 @@
 # Fssstack Start 🏃‍♂️
 
-Configurator for Fssstack projects. This repository is a pnpm workspace with a React/Vite frontend in `apps/frontend` and the publishable `@mp-lb/fssstack-cli` package in `packages/fssstack-cli`.
+CLI for creating FSS Stack projects. This repository is a pnpm workspace containing the publishable `@mp-lb/fssstack-cli` package in `packages/fssstack-cli`.
 
 ## Prerequisites
 
@@ -18,24 +18,13 @@ pnpm install
 
 If the project uses private packages or external services, make sure the required secrets are available in `.env`. Non-secret local defaults live in `.env.local`.
 
-## Run Locally
+## Run locally
 
-Start the local services with Zapper:
-
-```bash
-zap up
-```
-
-Open the configured homepage:
+Build and run the CLI from source:
 
 ```bash
-zap o
-```
-
-Run a single package or app directly with pnpm filters when you need to work outside the full service set:
-
-```bash
-pnpm --filter <package-name> dev
+pnpm --filter @mp-lb/fssstack-cli build
+node packages/fssstack-cli/dist/index.js --help
 ```
 
 ## Validate
@@ -64,7 +53,6 @@ its findings to `docs/audits/YYYY-MM-DD-fssstack.md` in an isolated worktree for
 
 ## Workspace
 
-- `apps/frontend` contains the React/Vite frontend.
 - `packages/fssstack-cli` contains the `fssstack` shell command.
 - `etc/` contains shared TypeScript, Vitest, and tooling configuration.
 - `docs/` contains project implementation guidance. Read shared standards directly from Forum with `fm read <file>.md --store mp-lb/dev`.

@@ -18,10 +18,6 @@
 
 [Delivery](https://hyperdoc.forumlabs.net/98099973-8064-493c-8624-54be649b7da8)
 
-<!-- Project types -->
-
-[Frontend UI](https://hyperdoc.forumlabs.net/ea51f940-b288-4132-a5ed-1977d6191830)
-
 <!-- Extensions -->
 
 [ArcNet](https://hyperdoc.forumlabs.net/b637441c-50e7-43ae-8d4a-d45a6d6efa06)

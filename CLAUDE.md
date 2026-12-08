@@ -33,7 +33,7 @@ In general, follow the boy scout principle. But if you come across tech debt tha
 
 # FSS Stack Start
 
-FSS Stack Start provides the configurator and CLI for creating FSS Stack projects. Keep its `fssstack.yaml` input contract aligned with the `fssstack-setup` skill in `mp-lb/stackforge`.
+FSS Stack Start provides the CLI for creating FSS Stack projects. Keep its `fssstack.yaml` input contract aligned with the `fssstack-setup` skill in `mp-lb/stackforge`.
 
 ### Related tooling
 
@@ -45,11 +45,6 @@ Keep only Fssstack Start-specific documents under `docs/`. This project has no d
 
 For FSS Stack alignment audits, follow root `audit.md`.
 
-## Project UI
-
-Frontend packages: `apps/frontend`. Run component installation in the relevant package.
-
-Installed shadcn component locations: `apps/frontend/src/components/ui` (configuration: `apps/frontend/components.json`, theme: `apps/frontend/src/index.css`).
 
 ## Standards and extensions
 
@@ -113,33 +108,6 @@ Forum store. Do not copy shared standards or extensions into it.
 ## Delivery
 
 Push `main` to run the configured delivery workflows for applications and packages. Check GitHub Actions and follow any project-specific release exceptions. A new Cloud Run custom domain gets its HTTPS certificate 15–60 minutes after the first deploy; until then connections to it fail, which is expected.
-
-
-<!-- Project types -->
-
-## Frontend
-
-Use shadcn/ui consistently for supported UI patterns. Reuse installed components before creating anything new; when a suitable component is missing, install it through the CLI rather than hand-building a substitute. Use the existing `cn` utility for conditional classes.
-
-Run these commands from the frontend package containing `components.json`:
-
-```sh
-pnpm dlx shadcn@latest list @shadcn
-pnpm dlx shadcn@latest search @shadcn -q dialog
-pnpm dlx shadcn@latest add dialog
-```
-
-`components.json` defines component aliases and the theme CSS location; resolve its `aliases.ui` through the app's TypeScript aliases to find installed components. Review existing files before installation and preserve local customizations; do not blindly use `--overwrite`.
-
-Use the shared theme tokens and existing component variants for colors, typography, spacing and radii. UI consistency takes priority over making one screen look different. Do not override theme-owned styles in individual components without a concrete reason; make intentional design-system changes at the shared theme or component level.
-
-CLI reference: https://ui.shadcn.com/docs/cli.
-
-### Loading UI
-
-Use Shad's `FullScreenLoading` and dot-matrix loader for full-screen application/session readiness and root Suspense gates. Keep inline loaders inline and preserve the project theme. Electron offline recovery must use packaged assets, independently of the hosted frontend.
-
-Read `fm read shared/fssstack/extensions/shad/README.md --store mp-lb/stackforge` for registry installation and verification.
 
 
 <!-- Extensions -->
