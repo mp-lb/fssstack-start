@@ -48,7 +48,7 @@ zap task check
 
 - `packages/fssstack-cli` contains the `fssstack` shell command.
 - `etc/` contains shared TypeScript, Vitest, and tooling configuration.
-- `docs/` contains project implementation guidance. Read shared standards directly from Forum with `fm read <file>.md --store mp-lb/dev`.
+- `docs/` contains project implementation guidance. Shared standards live in the `fssstack-*` skills.
 - `zap.yaml` defines local services, ports, and common development tasks.
 
 ## Development Notes
