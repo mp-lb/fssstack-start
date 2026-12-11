@@ -4,7 +4,7 @@ remote: mp-lb/fssstack-start
 emoji: 🏃‍♂️
 description: CLI for creating FSS Stack projects.
 tags:
-- mp-lb
-- fssstack
-- arcnet
+  - mp-lb
+  - fssstack
+  - arcnet
 setupCommand: zap task worktree-setup
