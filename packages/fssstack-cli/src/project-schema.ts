@@ -95,7 +95,11 @@ export const projectPromptSchema = z
         shadcnPresetPattern,
         "Use letters, numbers, underscores, and hyphens only.",
       )
-      .default(defaults.shadcnPreset),
+      .nullable()
+      .default(defaults.shadcnPreset)
+      .describe(
+        "shadcn/ui theme preset for React frontends, or null to scaffold them without shadcn/ui.",
+      ),
     extensions: z
       .array(z.enum(extensionSlugs))
       .default([...defaults.extensions]),
@@ -210,7 +214,7 @@ export const normalizeProjectPromptConfig = (
   description: config.description.trim(),
   githubRepository: config.githubRepository.trim(),
   packagePrefix: config.packagePrefix.trim().toLowerCase(),
-  shadcnPreset: config.shadcnPreset.trim(),
+  shadcnPreset: config.shadcnPreset?.trim() ?? null,
   extensions: [...new Set(config.extensions)],
   backendServices: config.backendServices
     .map(toSlug)

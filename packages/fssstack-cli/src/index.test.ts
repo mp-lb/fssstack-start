@@ -68,6 +68,19 @@ describe("fssstack cli", () => {
     expect(prompt).not.toContain("sync.example.yaml");
   });
 
+  it("lets a project opt out of shadcn/ui", () => {
+    const schema = JSON.parse(runFssstackCli(["schema"]));
+
+    expect(schema.properties.shadcnPreset.default).toBe("b1a1M7Tvs");
+
+    expect(
+      runFssstackCli(
+        ["prompt"],
+        '{"description":"My app","githubRepository":"example/my-app","shadcnPreset":null}',
+      ),
+    ).toContain("shadcnPreset: null");
+  });
+
   it("reports invalid JSON", () => {
     expect(() => runFssstackCli(["prompt"], "{")).toThrow("Invalid JSON");
   });
